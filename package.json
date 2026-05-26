@@ -1,0 +1,36 @@
+{
+  "name": "skill-vault",
+  "version": "1.0.0",
+  "description": "Personal snapshot vault for AI agent skills.",
+  "main": "dist/index.js",
+  "bin": {
+    "sv": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "sv": "tsx src/index.ts",
+    "check": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^14.0.3",
+    "fast-glob": "^3.3.3",
+    "ignore": "^7.0.5",
+    "prompts": "^2.4.2",
+    "simple-git": "^3.36.0",
+    "tar": "^7.5.15"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/prompts": "^2.4.9",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+  }
+}
